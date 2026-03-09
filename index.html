@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GT Comerrz</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+/* Golden Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:linear-gradient(90deg,#c9a227,#ffd700,#b8960b);
+}
+
+nav h1{
+color:black;
+font-size:28px;
+}
+
+nav a{
+margin:10px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+/* Golden Animated Text */
+
+.hero h2{
+font-size:60px;
+background:linear-gradient(90deg,#ffd700,#fff5b7,#ffd700);
+-webkit-background-clip:text;
+color:transparent;
+animation:shine 4s linear infinite;
+}
+
+@keyframes shine{
+0%{background-position:-500px;}
+100%{background-position:500px;}
+}
+
+/* 3D Product */
+
+.product{
+margin-top:50px;
+width:200px;
+height:200px;
+background:linear-gradient(145deg,#ffd700,#b8960b);
+border-radius:20px;
+transform-style:preserve-3d;
+animation:rotate3d 8s infinite linear;
+box-shadow:0 0 40px gold;
+}
+
+@keyframes rotate3d{
+0%{transform:rotateY(0deg) rotateX(0deg);}
+100%{transform:rotateY(360deg) rotateX(360deg);}
+}
+
+/* Products Section */
+
+.products{
+padding:50px;
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+width:220px;
+background:#111;
+border-radius:15px;
+padding:20px;
+text-align:center;
+transition:0.4s;
+border:1px solid gold;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 20px gold;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:gold;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+margin-top:10px;
+font-weight:bold;
+}
+
+/* Cursor Animation */
+
+.cursor{
+width:20px;
+height:20px;
+border:2px solid gold;
+border-radius:50%;
+position:fixed;
+pointer-events:none;
+transform:translate(-50%,-50%);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<nav>
+<h1>GT Comerrz</h1>
+
+<div>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h2>Welcome to GT Comerrz</h2>
+
+<div class="product"></div>
+
+</section>
+
+<section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083">
+<h3>Classic Glass</h3>
+<p>$49</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+<h3>Premium Glass</h3>
+<p>$79</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516822003754-cca485356ecb">
+<h3>Luxury Glass</h3>
+<p>$120</p>
+<button>Buy Now</button>
+</div>
+
+</section>
+
+<script>
+
+const cursor=document.querySelector(".cursor")
+
+document.addEventListener("mousemove",(e)=>{
+cursor.style.left=e.clientX+"px"
+cursor.style.top=e.clientY+"px"
+})
+
+</script>
+
+</body>
+  </html>
